@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Component Library</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+
+    <nav class="navbar navbar-expand-lg custom-nav px-3">
+        <div class="container-fluid">
+            <a class="navbar-brand fw-bold text-light" href="#">
+                Component Library
+            </a>
+
+            <button class="navbar-toggler bg-light" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navMenu">
+                <ul class="navbar-nav ms-auto gap-3">
+                    <li class="nav-item">
+                        <a class="nav-link text-light" href="#buttons">Buttons</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link text-light" href="#cards">Cards</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link text-light" href="#inputs">Inputs</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link text-light" href="#toastSection">Toasts</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero-section d-flex align-items-center">
+        <div class="overlay"></div>
+
+        <div class="container position-relative z-1">
+            <div class="row align-items-center">
+
+                <div class="col-lg-6 mb-5 mb-lg-0">
+                    <h1 class="hero-title">
+                        Elegant <span>Component Library</span>
+                    </h1>
+
+                    <p class="hero-text">
+                        Clean reusable UI components with smooth interactions,
+                        soft aesthetics and modern functionality.
+                    </p>
+
+                    <div class="hero-btns">
+                        <button class="btn custom-btn me-3">
+                            Explore
+                        </button>
+
+                        <button class="btn outline-btn">
+                            Docs
+                        </button>
+                    </div>
+                </div>
+
+                <div class="col-lg-6 text-center">
+                    <img src="image/image.jpg" class="hero-img img-fluid" alt="hero">
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="py-5" id="buttons">
+        <div class="container">
+
+            <div class="section-title text-center mb-5">
+                <h2>Buttons</h2>
+                <p>Soft interactive button styles</p>
+            </div>
+
+            <div class="row g-4 justify-content-center">
+
+                <div class="col-md-3">
+                    <button class="btn component-btn w-100">
+                        Primary
+                    </button>
+                </div>
+
+                <div class="col-md-3">
+                    <button class="btn component-btn-two w-100">
+                        Secondary
+                    </button>
+                </div>
+
+                <div class="col-md-3">
+                    <button class="btn glow-btn w-100">
+                        Hover Me
+                    </button>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="py-5 cards-section" id="cards">
+        <div class="container">
+
+            <div class="section-title text-center mb-5">
+                <h2>Cards</h2>
+                <p>Modern reusable card components</p>
+            </div>
+
+            <div class="row g-4">
+
+                <div class="col-lg-4">
+                    <div class="custom-card">
+                        <div class="card-icon">
+                            <i class="fa-solid fa-palette"></i>
+                        </div>
+
+                        <h4>Creative Design</h4>
+
+                        <p>
+                            Beautiful layouts crafted with modern aesthetics and responsive structure.
+                        </p>
+
+                        <button class="btn card-btn">
+                            Read More
+                        </button>
+                    </div>
+                </div>
+
+                <div class="col-lg-4">
+                    <div class="custom-card">
+                        <div class="card-icon">
+                            <i class="fa-solid fa-code"></i>
+                        </div>
+
+                        <h4>Clean Code</h4>
+
+                        <p>
+                            Structured components with reusable code and smooth user experience.
+                        </p>
+
+                        <button class="btn card-btn">
+                            Read More
+                        </button>
+                    </div>
+                </div>
+
+                <div class="col-lg-4">
+                    <div class="custom-card">
+                        <div class="card-icon">
+                            <i class="fa-solid fa-bolt"></i>
+                        </div>
+
+                        <h4>Fast UI</h4>
+
+                        <p>
+                            Lightweight and interactive functionality using JavaScript and Bootstrap.
+                        </p>
+
+                        <button class="btn card-btn">
+                            Read More
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="py-5" id="inputs">
+        <div class="container">
+
+            <div class="section-title text-center mb-5">
+                <h2>Inputs</h2>
+                <p>Interactive form elements</p>
+            </div>
+
+            <div class="row justify-content-center">
+                <div class="col-lg-6">
+
+                    <form class="input-box">
+
+                        <div class="mb-4">
+                            <label class="form-label">Name</label>
+                            <input type="text" class="form-control custom-input" placeholder="Enter your name">
+                        </div>
+
+                        <div class="mb-4">
+                            <label class="form-label">Email</label>
+                            <input type="email" class="form-control custom-input" placeholder="Enter your email">
+                        </div>
+
+                        <div class="mb-4 password-box">
+                            <label class="form-label">Password</label>
+
+                            <input type="password" id="password" class="form-control custom-input"
+                                placeholder="Enter password">
+
+                            <i class="fa-solid fa-eye toggle-password" id="togglePassword"></i>
+                        </div>
+
+                        <button class="btn submit-btn w-100">
+                            Submit
+                        </button>
+
+                    </form>
+
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="py-5 cards-section" id="toastSection">
+        <div class="container text-center">
+
+            <div class="section-title mb-5">
+                <h2>Toast Notification</h2>
+                <p>Interactive JS based toast alerts</p>
+            </div>
+
+            <button class="btn toast-btn" id="showToast">
+                Show Toast
+            </button>
+
+            <div class="toast-box" id="toastBox">
+                <i class="fa-solid fa-circle-check"></i>
+                Action Completed Successfully!
+            </div>
+
+        </div>
+    </section>
+
+    <section class="py-5">
+        <div class="container">
+
+            <div class="section-title text-center mb-5">
+                <h2>Documentation</h2>
+                <p>Quick guide to use components</p>
+            </div>
+
+            <div class="doc-box">
+
+                <div class="doc-item">
+                    <h5>Buttons</h5>
+                    <p>
+                        Use button classes for hover animations and modern CTA styles.
+                    </p>
+                </div>
+
+                <div class="doc-item">
+                    <h5>Cards</h5>
+                    <p>
+                        Reusable cards with icons, shadows and hover scaling.
+                    </p>
+                </div>
+
+                <div class="doc-item">
+                    <h5>Inputs</h5>
+                    <p>
+                        Floating modern inputs with focus effects and password toggle.
+                    </p>
+                </div>
+
+                <div class="doc-item">
+                    <h5>Toasts</h5>
+                    <p>
+                        Dynamic JS notifications with fade animation.
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <script src="app.js"></script>
+
+
+</body>
+
+</html>
